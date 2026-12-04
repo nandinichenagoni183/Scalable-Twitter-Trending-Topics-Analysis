@@ -94,7 +94,7 @@ This script file has the following arguments associated:
 Once you have installed Storm and configurated the environment (It is explained in further details in the blog provided at the end of this file), an example of execution  in a local environment could be:
 
 ```
-   java -jar trendingTopology.jar "es,en,pl,ar" "localhost:2181" "60,30" "trending-topology" "/home/nandinichenagoni183"
+   java -jar trendingTopology.jar "es,en,pl,ar" "localhost:2181" "60,30" "trending-topology" "/home/nandini"
 ```
 
 
